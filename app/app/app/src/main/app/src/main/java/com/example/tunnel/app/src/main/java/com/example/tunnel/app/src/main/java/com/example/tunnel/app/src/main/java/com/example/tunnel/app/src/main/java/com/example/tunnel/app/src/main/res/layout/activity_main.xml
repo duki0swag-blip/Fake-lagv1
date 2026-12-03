@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:id="@+id/status"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Apagado"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:paddingBottom="12dp" />
+
+        <Switch
+            android:id="@+id/switchOn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Tunel encendido"
+            android:textSize="16sp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Host del relay"
+            android:paddingTop="12dp" />
+
+        <EditText
+            android:id="@+id/host"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="text"
+            android:hint="1.2.3.4" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Puerto"
+            android:paddingTop="8dp" />
+
+        <EditText
+            android:id="@+id/port"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="number"
+            android:text="51820" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Modo"
+            android:paddingTop="12dp" />
+
+        <RadioGroup
+            android:id="@+id/modeGroup"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <RadioButton
+                android:id="@+id/modeNormal"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Normal" />
+
+            <RadioButton
+                android:id="@+id/modeLag"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Lag" />
+
+            <RadioButton
+                android:id="@+id/modeJitter"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Jitter" />
+        </RadioGroup>
+
+        <TextView
+            android:id="@+id/delayLabel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingTop="8dp"
+            android:text="Latencia: 300 ms" />
+
+        <SeekBar
+            android:id="@+id/delay"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <TextView
+            android:id="@+id/jitterLabel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Jitter: 60 ms" />
+
+        <SeekBar
+            android:id="@+id/jitter"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <TextView
+            android:id="@+id/lossLabel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Perdida: 0 %" />
+
+        <SeekBar
+            android:id="@+id/loss"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <TextView
+            android:id="@+id/mtuLabel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="MTU: 1400" />
+
+        <SeekBar
+            android:id="@+id/mtu"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingTop="8dp"
+            android:text="Rutas por el tunel (una por linea, CIDR)" />
+
+        <EditText
+            android:id="@+id/routes"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minLines="3"
+            android:gravity="top"
+            android:inputType="textMultiLine"
+            android:text="0.0.0.0/0" />
+
+        <Switch
+            android:id="@+id/discreet"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingTop="8dp"
+            android:text="Modo discreto (sin DNS propio)" />
+
+        <Button
+            android:id="@+id/saveBtn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="Guardar ajustes" />
+
+        <Button
+            android:id="@+id/pingBtn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Medir ping" />
+
+        <Button
+            android:id="@+id/bubbleBtn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Mostrar burbuja" />
+
+        <TextView
+            android:id="@+id/log"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingTop="12dp"
+            android:textSize="12sp"
+            android:fontFamily="monospace"
+            android:text="" />
+    </LinearLayout>
+</ScrollView>
